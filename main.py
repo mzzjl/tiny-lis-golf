@@ -1,5 +1,4 @@
-from glob import*
-from bisect import*
+from glob import*;from bisect import*
 for f in glob('/input/*'):
  a=map(int,open(f).read().split());next(a)
  w=open('/output/'+f[7:-3]+'.out','w').write
